@@ -1,0 +1,5 @@
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\NewAnomalyThreatsFigmentCorporation\1.7\Assemblies\NewAnomalyThreatsFigmentCorporation.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\NewAnomalyThreatsFigmentCorporation\Source\NewAnomalyThreatsFigmentCorporation\obj\Debug\NewAnomalyThreatsFigmentCorporation.csproj.AssemblyReference.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\NewAnomalyThreatsFigmentCorporation\Source\NewAnomalyThreatsFigmentCorporation\obj\Debug\NewAnomalyThreatsFigmentCorporation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\NewAnomalyThreatsFigmentCorporation\Source\NewAnomalyThreatsFigmentCorporation\obj\Debug\NewAnomalyThreatsFigmentCorporation.csproj.CoreCompileInputs.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\NewAnomalyThreatsFigmentCorporation\Source\NewAnomalyThreatsFigmentCorporation\obj\Debug\NewAnomalyThreatsFigmentCorporation.dll

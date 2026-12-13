@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <NAT.EntityTrackerDef>
+    <defName>NAT_FigmentCorporation</defName>
+    <trackerClass>NAT.FigmentCorporationTracker</trackerClass>
+  </NAT.EntityTrackerDef>
+
+</Defs>
