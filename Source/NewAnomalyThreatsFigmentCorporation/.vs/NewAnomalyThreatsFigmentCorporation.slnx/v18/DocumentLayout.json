@@ -3,8 +3,16 @@
   "WorkspaceRootPath": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\NewAnomalyThreatsFigmentCorporation\\Source\\NewAnomalyThreatsFigmentCorporation\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{CFC42F47-ED54-BB1D-D510-DAA6E7A717CE}|NewAnomalyThreatsFigmentCorporation.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\rimworld\\mods\\newanomalythreatsfigmentcorporation\\source\\newanomalythreatsfigmentcorporation\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CFC42F47-ED54-BB1D-D510-DAA6E7A717CE}|NewAnomalyThreatsFigmentCorporation.csproj|solutionrelative:class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CFC42F47-ED54-BB1D-D510-DAA6E7A717CE}|NewAnomalyThreatsFigmentCorporation.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\rimworld\\mods\\newanomalythreatsfigmentcorporation\\source\\newanomalythreatsfigmentcorporation\\figmentcorporationtracker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFC42F47-ED54-BB1D-D510-DAA6E7A717CE}|NewAnomalyThreatsFigmentCorporation.csproj|solutionrelative:figmentcorporationtracker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFC42F47-ED54-BB1D-D510-DAA6E7A717CE}|NewAnomalyThreatsFigmentCorporation.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\rimworld\\mods\\newanomalythreatsfigmentcorporation\\source\\newanomalythreatsfigmentcorporation\\hediffcomp_corporationchip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFC42F47-ED54-BB1D-D510-DAA6E7A717CE}|NewAnomalyThreatsFigmentCorporation.csproj|solutionrelative:hediffcomp_corporationchip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFC42F47-ED54-BB1D-D510-DAA6E7A717CE}|NewAnomalyThreatsFigmentCorporation.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\rimworld\\mods\\newanomalythreatsfigmentcorporation\\source\\newanomalythreatsfigmentcorporation\\defof.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFC42F47-ED54-BB1D-D510-DAA6E7A717CE}|NewAnomalyThreatsFigmentCorporation.csproj|solutionrelative:defof.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,17 +22,45 @@
       "DocumentGroups": [
         {
           "DockedHeight": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DefOf.cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\NewAnomalyThreatsFigmentCorporation\\Source\\NewAnomalyThreatsFigmentCorporation\\DefOf.cs",
+              "RelativeDocumentMoniker": "DefOf.cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\NewAnomalyThreatsFigmentCorporation\\Source\\NewAnomalyThreatsFigmentCorporation\\DefOf.cs",
+              "RelativeToolTip": "DefOf.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T19:13:47.616Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HediffComp_CorporationChip.cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\NewAnomalyThreatsFigmentCorporation\\Source\\NewAnomalyThreatsFigmentCorporation\\HediffComp_CorporationChip.cs",
+              "RelativeDocumentMoniker": "HediffComp_CorporationChip.cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\NewAnomalyThreatsFigmentCorporation\\Source\\NewAnomalyThreatsFigmentCorporation\\HediffComp_CorporationChip.cs",
+              "RelativeToolTip": "HediffComp_CorporationChip.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwBsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T12:26:53.576Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Class1.cs",
-              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\NewAnomalyThreatsFigmentCorporation\\Source\\NewAnomalyThreatsFigmentCorporation\\Class1.cs",
-              "RelativeDocumentMoniker": "Class1.cs",
-              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\NewAnomalyThreatsFigmentCorporation\\Source\\NewAnomalyThreatsFigmentCorporation\\Class1.cs",
-              "RelativeToolTip": "Class1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
+              "Title": "FigmentCorporationTracker.cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\NewAnomalyThreatsFigmentCorporation\\Source\\NewAnomalyThreatsFigmentCorporation\\FigmentCorporationTracker.cs",
+              "RelativeDocumentMoniker": "FigmentCorporationTracker.cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\NewAnomalyThreatsFigmentCorporation\\Source\\NewAnomalyThreatsFigmentCorporation\\FigmentCorporationTracker.cs",
+              "RelativeToolTip": "FigmentCorporationTracker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-13T15:47:06.95Z",
               "EditorCaption": "",
